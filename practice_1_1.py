@@ -1,0 +1,7 @@
+surname = input("Введіть прізвище: ")
+name = input("Введіть ім'я: ")
+age = input("Введіть рік народження: ")
+print(surname, name, ",", age, "р. н.")
+print("Прізвище:", surname)
+print("Ім'я:", name)
+print("Рік народження:", age)
