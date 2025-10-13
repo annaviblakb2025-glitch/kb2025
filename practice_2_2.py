@@ -1,0 +1,7 @@
+n = int(input("Введіть кількість:"))
+print("  /////   " * n )
+print(' +"""""+  ' * n )
+print("(| o o |) "* n)
+print(" |  ^  |  "* n )
+print(" | '-' |  "* n )
+print(" +-----+  "* n )
